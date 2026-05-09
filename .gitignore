@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Data files
+data/
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+# Model checkpoints and outputs
+best_model*/
+checkpoint*/
+outputs/
+Results/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+wandb/
